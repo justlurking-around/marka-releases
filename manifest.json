@@ -1,7 +1,7 @@
 {
-    "notes":  "Marka 0.3.3 - Live two-column SF9 preview in the app, logo upload from the report cards and SF10 views, SF5 promotion report, official SF10 registrar record, real-data validation tests, and a refreshed website with SF9/SF10 explanations and new screenshots.",
-    "url":  "https://github.com/justlurking-around/marka-releases/releases/download/v0.3.3/MarkaSetup-0.3.3.exe",
-    "version":  "0.3.3",
-    "size":  80601168,
-    "sha256":  "c0a88d79d0c1dbc5c1bdcce0408762381897c0bd1b2bab66a5bded9429e53d04"
+    "notes":  "Marka 0.3.4 - School Register (SF1), Monthly Learner Movement and Attendance (SF4), and Learner\u0027s Basic Health and Nutrition Report (SF8) with a dedicated Forms view, health records and BMI, plus website updates.",
+    "url":  "https://github.com/justlurking-around/marka-releases/releases/download/v0.3.4/MarkaSetup-0.3.4.exe",
+    "version":  "0.3.4",
+    "size":  80606552,
+    "sha256":  "4d6c45976c97f914fef17dbc07103a2c6c1950be6bbe433bfde55db60f5eb0cc"
 }
