@@ -1,7 +1,7 @@
 {
-    "notes":  "Marka 0.3.4 - School Register (SF1), Monthly Learner Movement and Attendance (SF4), and Learner\u0027s Basic Health and Nutrition Report (SF8) with a dedicated Forms view, health records and BMI, plus website updates.",
-    "url":  "https://github.com/justlurking-around/marka-releases/releases/download/v0.3.4/MarkaSetup-0.3.4.exe",
-    "version":  "0.3.4",
-    "size":  80606552,
-    "sha256":  "4d6c45976c97f914fef17dbc07103a2c6c1950be6bbe433bfde55db60f5eb0cc"
+    "notes":  "Marka 0.3.5 - SF1, SF4, SF5, SF6, and SF8 now follow the official DepEd LIS column layouts, with the SF6 school-level promotion summary and the official SF8 height/BMI columns.",
+    "url":  "https://github.com/justlurking-around/marka-releases/releases/download/v0.3.5/MarkaSetup-0.3.5.exe",
+    "version":  "0.3.5",
+    "size":  80594352,
+    "sha256":  "06617c50dae947ff7be436469642651418e2476c1d697795dd03f7b8e804fd60"
 }
