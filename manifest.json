@@ -1,7 +1,7 @@
 {
-    "notes":  "Marka 0.3.5 - SF1, SF4, SF5, SF6, and SF8 now follow the official DepEd LIS column layouts, with the SF6 school-level promotion summary and the official SF8 height/BMI columns.",
-    "url":  "https://github.com/justlurking-around/marka-releases/releases/download/v0.3.5/MarkaSetup-0.3.5.exe",
-    "version":  "0.3.5",
-    "size":  80594352,
-    "sha256":  "06617c50dae947ff7be436469642651418e2476c1d697795dd03f7b8e804fd60"
+    "notes":  "Marka 0.3.6 - Inter and Source Serif 4 are now bundled with the app and the website. The interface looks the same offline, and no external font requests are made.",
+    "url":  "https://github.com/justlurking-around/marka-releases/releases/download/v0.3.6/MarkaSetup-0.3.6.exe",
+    "version":  "0.3.6",
+    "size":  80789720,
+    "sha256":  "ac87247c76a3461805ee852cff6f272d18895bf9144ea589a6306ee8877227b0"
 }
