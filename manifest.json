@@ -1,8 +1,8 @@
 {
-  "version": "0.4.2",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.2/MarkaSetup-0.4.2.exe",
-  "sha256": "0c5d726d1e62d2f3770f67a5fa04f41294952f363d9a9c1b0ec146166289aa37",
-  "size": 80860976,
-  "notes": "Marka 0.4.2 - redesigned settings workspace, add sections in the app, school-wide learner limits, encrypted school database, signed update manifests, and a stricter phone scanner.",
-  "signature": "k0sn4sXe4iVuf74hSdUkXbSN2KgBZqEfq\u002BEMN5iGOn32rII6\u002BeUMATGLDT8Z8EmytzlwipRLHXJ\u002BlJhbTnIoVg=="
+  "version": "0.4.3",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.3/MarkaSetup-0.4.3.exe",
+  "sha256": "4befaeb0bfb97462c7a55cec6510486d57b5b866eb958b561ce70d9dd8694d28",
+  "size": 80836936,
+  "notes": "Marka 0.4.3 - Settings is now a tabbed workspace, the Users list is aligned, School forms and SF10 use modern card grids, and every view gets a cleaner visual refresh.",
+  "signature": "P3I\u002BNIQWDnpVfvEfK1Q9AhiJ/7/lNyTBd\u002BLqc5t1GCZH9c9EHxxwbmt0qQvGrVWDNEgJGHyTwvKxtZCC\u002BOyHig=="
 }
