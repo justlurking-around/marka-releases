@@ -1,7 +1,8 @@
 {
-    "notes":  "Marka 0.3.6 - Inter and Source Serif 4 are now bundled with the app and the website. The interface looks the same offline, and no external font requests are made.",
-    "url":  "https://github.com/justlurking-around/marka-releases/releases/download/v0.3.6/MarkaSetup-0.3.6.exe",
-    "version":  "0.3.6",
-    "size":  80789720,
-    "sha256":  "ac87247c76a3461805ee852cff6f272d18895bf9144ea589a6306ee8877227b0"
+  "version": "0.4.2",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.2/MarkaSetup-0.4.2.exe",
+  "sha256": "0c5d726d1e62d2f3770f67a5fa04f41294952f363d9a9c1b0ec146166289aa37",
+  "size": 80860976,
+  "notes": "Marka 0.4.2 - redesigned settings workspace, add sections in the app, school-wide learner limits, encrypted school database, signed update manifests, and a stricter phone scanner.",
+  "signature": "k0sn4sXe4iVuf74hSdUkXbSN2KgBZqEfq\u002BEMN5iGOn32rII6\u002BeUMATGLDT8Z8EmytzlwipRLHXJ\u002BlJhbTnIoVg=="
 }
