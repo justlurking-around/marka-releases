@@ -1,8 +1,8 @@
 {
-  "version": "0.4.3",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.3/MarkaSetup-0.4.3.exe",
-  "sha256": "4befaeb0bfb97462c7a55cec6510486d57b5b866eb958b561ce70d9dd8694d28",
-  "size": 80836936,
-  "notes": "Marka 0.4.3 - Settings is now a tabbed workspace, the Users list is aligned, School forms and SF10 use modern card grids, and every view gets a cleaner visual refresh.",
-  "signature": "P3I\u002BNIQWDnpVfvEfK1Q9AhiJ/7/lNyTBd\u002BLqc5t1GCZH9c9EHxxwbmt0qQvGrVWDNEgJGHyTwvKxtZCC\u002BOyHig=="
+  "version": "0.4.4",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.4/MarkaSetup-0.4.4.exe",
+  "sha256": "540a8ef1bb668ccf47f61036cddfb16d44647f5fa1631963e6b69761366a741a",
+  "size": 80842824,
+  "notes": "Marka 0.4.4 - fairer pricing (Adviser $3.49, Department $6.99, School $11.99, Unlimited $22.99 per month), SHS track/strand on sections and SF9, and clear pricing on the website.",
+  "signature": "T/5du/JVmUtU6Kz3tPntJckhJWdKvaq3N9KE6Jaa/fNxMRnB2nGw0EOjodvBuL5jhYja09qljtKbtFEtW/qCZg=="
 }

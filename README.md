@@ -7,27 +7,21 @@ local-first Windows assessment system for Philippine schools and review centers.
 repository contains no source code, build scripts, certificates, private keys,
 databases, or learner records.
 
-## Latest: 0.4.3
+## Latest: 0.4.4
 
-- Installer: `MarkaSetup-0.4.3.exe`
-- Size: 80,836,936 bytes (about 80.8 MB)
-- SHA-256: `4befaeb0bfb97462c7a55cec6510486d57b5b866eb958b561ce70d9dd8694d28`
+- Installer: `MarkaSetup-0.4.4.exe`
+- Size: 80,842,824 bytes (about 80.8 MB)
+- SHA-256: `540a8ef1bb668ccf47f61036cddfb16d44647f5fa1631963e6b69761366a741a`
 
-0.4.3 turns Settings into a tabbed workspace, fixes the Users list alignment,
-rebuilds School forms and SF10 as modern card grids, and refreshes the visual
-language across every view. It includes the 0.4.2 work: in-app sections,
-school-wide learner limits, encrypted database, signed update manifests, and a
-hardened phone scanner. Existing installations should update through the app's
-**Check for updates** action.
-
-Download from the **Releases** tab. The `manifest.json` file at the repository
-root is the update channel used by the desktop app; it is signed with Marka's
-ECDSA key and unsigned manifests are rejected.
+0.4.4 introduces fairer, market-aligned pricing: Adviser $3.49, Department $6.99,
+School $11.99, and Unlimited $22.99 per month, with yearly billing at ten months'
+price. It also adds the SHS track/strand to sections and the SF9, and publishes
+the pricing on the website.
 
 ## Verify the download
 
 ```powershell
-Get-FileHash .\MarkaSetup-0.4.3.exe -Algorithm SHA256
+Get-FileHash .\MarkaSetup-0.4.4.exe -Algorithm SHA256
 ```
 
 Compare the result with `SHA256SUMS.txt` and the hash in `manifest.json`. If the
