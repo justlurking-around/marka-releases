@@ -7,20 +7,22 @@ local-first Windows assessment system for Philippine schools and review centers.
 repository contains no source code, build scripts, certificates, private keys,
 databases, or learner records.
 
-## Latest: 0.4.7
+## Latest: 0.4.8
 
-- Installer: `MarkaSetup-0.4.7.exe`
-- Size: 80,870,688 bytes (about 80.9 MB)
-- SHA-256: `19965f472a871dd0a31d600a2ec941e60f8075cb24d58a037db78c6ce63f05cd`
+- Installer: `MarkaSetup-0.4.8.exe`
+- Size: 80,900,096 bytes (about 80.9 MB)
+- SHA-256: `63e6b4f38d4c516c5952be47b21a5f56cc2405e57360c8b4fb41419bdf2f83b4`
 
-0.4.7 imports the official SF1 workbook (XLSX or CSV), exports the E-Class
-Record and SF9 as Excel workbooks, and lets a school rename subjects (including
-SHS electives) per section.
+0.4.8 adds the Kindergarten and Grade 1 competency checklist. Kindergarten uses the
+four official developmental domains and 60 competencies; Grade 1 uses the PACE
+competencies for Reading and Literacy, Language, Mathematics, GMRC, and Makabansa.
+A-E ratings are saved per learner and term, the PACE form and descriptive progress
+report print on A4 portrait, and these two levels route away from numeric grades.
 
 ## Verify the download
 
 ```powershell
-Get-FileHash .\MarkaSetup-0.4.7.exe -Algorithm SHA256
+Get-FileHash .\MarkaSetup-0.4.8.exe -Algorithm SHA256
 ```
 
 Compare the result with `SHA256SUMS.txt` and the hash in `manifest.json`. If the

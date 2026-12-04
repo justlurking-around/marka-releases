@@ -1,8 +1,8 @@
 {
-  "version": "0.4.7",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.7/MarkaSetup-0.4.7.exe",
-  "sha256": "19965f472a871dd0a31d600a2ec941e60f8075cb24d58a037db78c6ce63f05cd",
-  "size": 80870688,
-  "notes": "Marka 0.4.7 - import the official SF1 workbook (XLSX or CSV), export the E-Class Record and SF9 as Excel workbooks, and rename subjects such as SHS electives per section.",
-  "signature": "3Id3dZgrcYCgVcv\u002BfGm3fZ53Ta8Dy5l8\u002B1lU9R4BlnGxoGPcR9pqjwZnokp6NgCDSPARFx9p81NSS7pXIOhMnA=="
+  "version": "0.4.8",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.8/MarkaSetup-0.4.8.exe",
+  "sha256": "63e6b4f38d4c516c5952be47b21a5f56cc2405e57360c8b4fb41419bdf2f83b4",
+  "size": 80900096,
+  "notes": "Marka 0.4.8 - Kindergarten and Grade 1 competency checklists: official developmental domains and PACE competencies, A-E ratings saved per learner and term, printable PACE form and descriptive progress report, Kindergarten sections, and descriptive report routing instead of numeric grades.",
+  "signature": "DFiCkYXPA7nk\u002B8MVo2dsDoXTRTAdyTLQcFLUKV9KKT6hCiWxoPU29bnXbj4gLyL40wyC9HminSUB9o3i9qp5eQ=="
 }
