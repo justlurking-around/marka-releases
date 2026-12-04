@@ -10,8 +10,8 @@ databases, or learner records.
 ## Latest: 0.4.8
 
 - Installer: `MarkaSetup-0.4.8.exe`
-- Size: 80,900,096 bytes (about 80.9 MB)
-- SHA-256: `63e6b4f38d4c516c5952be47b21a5f56cc2405e57360c8b4fb41419bdf2f83b4`
+- Size: 80,886,544 bytes (about 80.9 MB)
+- SHA-256: `bd675cf7251a77d10bd2319739c53f2a118b5fc2a0b7b0c1d4064d6ad543f63f`
 
 0.4.8 adds the Kindergarten and Grade 1 competency checklist. Kindergarten uses the
 four official developmental domains and 60 competencies; Grade 1 uses the PACE
