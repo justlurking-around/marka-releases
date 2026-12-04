@@ -1,8 +1,8 @@
 {
-  "version": "0.4.5",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.5/MarkaSetup-0.4.5.exe",
-  "sha256": "0782ca0bd85d8f07f7667b84cca6f3442d2eb5bc34a80fa691191469d7e0d0f4",
-  "size": 80850688,
-  "notes": "Marka 0.4.5 - SHS Core and Academic/TechPro subjects with units, Grade 2/3 subject sets, and a subject picker that follows the selected section.",
-  "signature": "7i6pB0kH9Tu8LZpEH42QdiIqymLDKnSCHLVn\u002BDBCL6a9tlNPpIg9JVgVymF\u002Bqjd9NUFFv8bR6iJ311YLaGdhGA=="
+  "version": "0.4.6",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.6/MarkaSetup-0.4.6.exe",
+  "sha256": "eb86d8c94b7712c0b6b42f8a072bc5db83bb8a06351c975660a251d41bd00986",
+  "size": 80858104,
+  "notes": "Marka 0.4.6 - fixes SHS score entry with DO 015 weights, speeds up report cards with a single grade query, ignores stale grades after a section move, and updates the ruleset fingerprint.",
+  "signature": "ErH9CdNEyja8h7SFWJIArs5aqqf7CvX0IM1BgBESNGe52I4lD3nrr\u002BLuGktQ1mn0/EcVJwpKnrwzqx1r5fF6mQ=="
 }
