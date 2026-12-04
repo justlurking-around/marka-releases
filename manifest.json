@@ -1,8 +1,8 @@
 {
-  "version": "0.4.4",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.4/MarkaSetup-0.4.4.exe",
-  "sha256": "540a8ef1bb668ccf47f61036cddfb16d44647f5fa1631963e6b69761366a741a",
-  "size": 80842824,
-  "notes": "Marka 0.4.4 - fairer pricing (Adviser $3.49, Department $6.99, School $11.99, Unlimited $22.99 per month), SHS track/strand on sections and SF9, and clear pricing on the website.",
-  "signature": "T/5du/JVmUtU6Kz3tPntJckhJWdKvaq3N9KE6Jaa/fNxMRnB2nGw0EOjodvBuL5jhYja09qljtKbtFEtW/qCZg=="
+  "version": "0.4.5",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.5/MarkaSetup-0.4.5.exe",
+  "sha256": "0782ca0bd85d8f07f7667b84cca6f3442d2eb5bc34a80fa691191469d7e0d0f4",
+  "size": 80850688,
+  "notes": "Marka 0.4.5 - SHS Core and Academic/TechPro subjects with units, Grade 2/3 subject sets, and a subject picker that follows the selected section.",
+  "signature": "7i6pB0kH9Tu8LZpEH42QdiIqymLDKnSCHLVn\u002BDBCL6a9tlNPpIg9JVgVymF\u002Bqjd9NUFFv8bR6iJ311YLaGdhGA=="
 }

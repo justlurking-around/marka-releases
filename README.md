@@ -7,21 +7,20 @@ local-first Windows assessment system for Philippine schools and review centers.
 repository contains no source code, build scripts, certificates, private keys,
 databases, or learner records.
 
-## Latest: 0.4.4
+## Latest: 0.4.5
 
-- Installer: `MarkaSetup-0.4.4.exe`
-- Size: 80,842,824 bytes (about 80.8 MB)
-- SHA-256: `540a8ef1bb668ccf47f61036cddfb16d44647f5fa1631963e6b69761366a741a`
+- Installer: `MarkaSetup-0.4.5.exe`
+- Size: 80,850,688 bytes (about 80.9 MB)
+- SHA-256: `0782ca0bd85d8f07f7667b84cca6f3442d2eb5bc34a80fa691191469d7e0d0f4`
 
-0.4.4 introduces fairer, market-aligned pricing: Adviser $3.49, Department $6.99,
-School $11.99, and Unlimited $22.99 per month, with yearly billing at ten months'
-price. It also adds the SHS track/strand to sections and the SF9, and publishes
-the pricing on the website.
+0.4.5 adds the SHS Core and Academic/TechPro subject sets with units, Grade 2
+and Grade 3 MATATAG subject sets, and a class-record subject picker that follows
+the selected section. It keeps the 0.4.4 market-aligned pricing.
 
 ## Verify the download
 
 ```powershell
-Get-FileHash .\MarkaSetup-0.4.4.exe -Algorithm SHA256
+Get-FileHash .\MarkaSetup-0.4.5.exe -Algorithm SHA256
 ```
 
 Compare the result with `SHA256SUMS.txt` and the hash in `manifest.json`. If the
