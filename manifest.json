@@ -1,8 +1,8 @@
 {
-  "version": "0.4.6",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.6/MarkaSetup-0.4.6.exe",
-  "sha256": "eb86d8c94b7712c0b6b42f8a072bc5db83bb8a06351c975660a251d41bd00986",
-  "size": 80858104,
-  "notes": "Marka 0.4.6 - fixes SHS score entry with DO 015 weights, speeds up report cards with a single grade query, ignores stale grades after a section move, and updates the ruleset fingerprint.",
-  "signature": "ErH9CdNEyja8h7SFWJIArs5aqqf7CvX0IM1BgBESNGe52I4lD3nrr\u002BLuGktQ1mn0/EcVJwpKnrwzqx1r5fF6mQ=="
+  "version": "0.4.7",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.7/MarkaSetup-0.4.7.exe",
+  "sha256": "19965f472a871dd0a31d600a2ec941e60f8075cb24d58a037db78c6ce63f05cd",
+  "size": 80870688,
+  "notes": "Marka 0.4.7 - import the official SF1 workbook (XLSX or CSV), export the E-Class Record and SF9 as Excel workbooks, and rename subjects such as SHS electives per section.",
+  "signature": "3Id3dZgrcYCgVcv\u002BfGm3fZ53Ta8Dy5l8\u002B1lU9R4BlnGxoGPcR9pqjwZnokp6NgCDSPARFx9p81NSS7pXIOhMnA=="
 }

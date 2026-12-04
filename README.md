@@ -7,20 +7,20 @@ local-first Windows assessment system for Philippine schools and review centers.
 repository contains no source code, build scripts, certificates, private keys,
 databases, or learner records.
 
-## Latest: 0.4.6
+## Latest: 0.4.7
 
-- Installer: `MarkaSetup-0.4.6.exe`
-- Size: 80,858,104 bytes (about 80.9 MB)
-- SHA-256: `eb86d8c94b7712c0b6b42f8a072bc5db83bb8a06351c975660a251d41bd00986`
+- Installer: `MarkaSetup-0.4.7.exe`
+- Size: 80,870,688 bytes (about 80.9 MB)
+- SHA-256: `19965f472a871dd0a31d600a2ec941e60f8075cb24d58a037db78c6ce63f05cd`
 
-0.4.6 fixes SHS score entry by adding DO 015 weights for the SHS subjects,
-reduces the report card to a single grade query, ignores stale grades after a
-learner moves sections, and updates the ruleset fingerprint.
+0.4.7 imports the official SF1 workbook (XLSX or CSV), exports the E-Class
+Record and SF9 as Excel workbooks, and lets a school rename subjects (including
+SHS electives) per section.
 
 ## Verify the download
 
 ```powershell
-Get-FileHash .\MarkaSetup-0.4.6.exe -Algorithm SHA256
+Get-FileHash .\MarkaSetup-0.4.7.exe -Algorithm SHA256
 ```
 
 Compare the result with `SHA256SUMS.txt` and the hash in `manifest.json`. If the
