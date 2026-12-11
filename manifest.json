@@ -1,8 +1,8 @@
 {
-  "version": "0.4.12",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.12/MarkaSetup-0.4.12.exe",
-  "sha256": "e1f3793ecd529a4e212a9516b2cce093ad5c5db82d9c424d4790861b31e8d3ca",
-  "size": 80915704,
-  "notes": "Marka 0.4.12 - UI/UX legibility release. Larger, higher-contrast text, bigger touch targets, visible keyboard focus, in-app dialogs with masked signatory PIN, busy feedback for scan/post/print, numeric keyboards, Larger text setting, reduced-motion support.",
-  "signature": "PvIaWRPtP7f4es3bOsL\u002BtJ1kbiwFW5P0\u002BtSoTzQHRrMU8CZUffl7ldt29lN\u002BcbbBOCVngPgRImNz\u002B4ih1dYNNA=="
+  "version": "0.4.13",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.13/MarkaSetup-0.4.13.exe",
+  "sha256": "df71d6f63928e3b026a676befddb609939d93c39a21086b1efa81fd5c53b0a15",
+  "size": 80897312,
+  "notes": "Marka 0.4.13 - teacher-first UI polish. Branded launch screen, teacher-facing dashboard hero with greeting and motion graphics, staggered transitions, KPI count-up, and scroll-shadow fix. Respects reduced motion. No grading or data changes.",
+  "signature": "Nusly2gICLE7UTLzg6wA3ng95PD5Fx/AmWGrR06WjARvBZth3A02bUhA2iJ1OLvpenxX8C81VkXllVkAyzgogA=="
 }
