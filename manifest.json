@@ -1,8 +1,8 @@
 {
-  "version": "0.4.14",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.14/MarkaSetup-0.4.14.exe",
-  "sha256": "11cfba868c58cb7fd282f38ce2e3123434c2afadd1a5eb59d290dc2f1a24bf2c",
-  "size": 80914280,
-  "notes": "Marka 0.4.14 - slower splash, new icon, dashboard polish. 3-second branded launch sequence with staged animations, a new Marka app icon (favicon/rail/splash/Windows exe), and a more distinctive dashboard hero. No grading or data changes.",
-  "signature": "mtUOAfEQgXDdv/L2dehIZvxNezwjA2gKiGtP99\u002BeqH7kR1DY/sWNoBAuym38w\u002BlgU0syAlvjWxaRqZuPWbvchw=="
+  "version": "0.4.15",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.15/MarkaSetup-0.4.15.exe",
+  "sha256": "694b09fe15f6c14732f8242a8fcb672f0e564113a362b3959720bd142ec8931b",
+  "size": 80919488,
+  "notes": "Marka 0.4.15 - report card and checklist fixes. Learner picker on Report cards so each learner\u0027s preview and remark are correct; checklist print buttons hidden on non-K/G1 sections; title duplication removed; hardcoded placeholders removed; print panel follows A4/A5 layout.",
+  "signature": "MA9UdHpLGxotfeCr3sStLd1maR6CoewC4lxzQ/t/T\u002BqxQvMF2WAHDyHxgljYNVQoRW5\u002BN5lr2xlvP6rgfuaZTA=="
 }
