@@ -1,8 +1,8 @@
 {
-  "version": "0.4.8",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.8/MarkaSetup-0.4.8.exe",
-  "sha256": "bd675cf7251a77d10bd2319739c53f2a118b5fc2a0b7b0c1d4064d6ad543f63f",
-  "size": 80886544,
-  "notes": "Marka 0.4.8 - Kindergarten and Grade 1 competency checklists: official developmental domains and PACE competencies, A-E ratings saved per learner and term, printable PACE form and descriptive progress report, Kindergarten sections, and descriptive report routing instead of numeric grades.",
-  "signature": "YNHSvzTxwvpsqvGWHbjc/p\u002BOvmRH0KmyzjpgNsosBsfu62BfNLA2M6uK8IdWckQZ8/QGW1yuJD\u002B0iqtE7KqJjQ=="
+  "version": "0.4.11",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.11/MarkaSetup-0.4.11.exe",
+  "sha256": "6b76b72bd480afe0957bc865873ff89bbf4448d738d531c013088d5030353dc2",
+  "size": 80898584,
+  "notes": "Marka 0.4.11 - security hardening release. Clock rollback protection rebuilt with dual salt persistence and fail-closed paid-license checks; update signing separated from the license signing key; XLSX import and OMR scan resource limits; encrypted offline key custody; signatory PIN hardening with idle sign-out; CSV formula-injection and error-logging fixes.",
+  "signature": "vs/F/sN2q0rLajtgJrEGesS5HGkjuxcFu1FjefQt/6JI3/MumUlETQdhs8LxA42d6rdhAvtTgBvIhZBB4txM2A=="
 }
