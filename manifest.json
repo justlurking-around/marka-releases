@@ -1,8 +1,8 @@
 {
-  "version": "0.4.11",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.11/MarkaSetup-0.4.11.exe",
-  "sha256": "6b76b72bd480afe0957bc865873ff89bbf4448d738d531c013088d5030353dc2",
-  "size": 80898584,
-  "notes": "Marka 0.4.11 - security hardening release. Clock rollback protection rebuilt with dual salt persistence and fail-closed paid-license checks; update signing separated from the license signing key; XLSX import and OMR scan resource limits; encrypted offline key custody; signatory PIN hardening with idle sign-out; CSV formula-injection and error-logging fixes.",
-  "signature": "vs/F/sN2q0rLajtgJrEGesS5HGkjuxcFu1FjefQt/6JI3/MumUlETQdhs8LxA42d6rdhAvtTgBvIhZBB4txM2A=="
+  "version": "0.4.12",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.12/MarkaSetup-0.4.12.exe",
+  "sha256": "e1f3793ecd529a4e212a9516b2cce093ad5c5db82d9c424d4790861b31e8d3ca",
+  "size": 80915704,
+  "notes": "Marka 0.4.12 - UI/UX legibility release. Larger, higher-contrast text, bigger touch targets, visible keyboard focus, in-app dialogs with masked signatory PIN, busy feedback for scan/post/print, numeric keyboards, Larger text setting, reduced-motion support.",
+  "signature": "PvIaWRPtP7f4es3bOsL\u002BtJ1kbiwFW5P0\u002BtSoTzQHRrMU8CZUffl7ldt29lN\u002BcbbBOCVngPgRImNz\u002B4ih1dYNNA=="
 }
