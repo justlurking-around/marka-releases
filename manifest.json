@@ -1,8 +1,8 @@
 {
-  "version": "0.4.13",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.13/MarkaSetup-0.4.13.exe",
-  "sha256": "df71d6f63928e3b026a676befddb609939d93c39a21086b1efa81fd5c53b0a15",
-  "size": 80897312,
-  "notes": "Marka 0.4.13 - teacher-first UI polish. Branded launch screen, teacher-facing dashboard hero with greeting and motion graphics, staggered transitions, KPI count-up, and scroll-shadow fix. Respects reduced motion. No grading or data changes.",
-  "signature": "Nusly2gICLE7UTLzg6wA3ng95PD5Fx/AmWGrR06WjARvBZth3A02bUhA2iJ1OLvpenxX8C81VkXllVkAyzgogA=="
+  "version": "0.4.14",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.14/MarkaSetup-0.4.14.exe",
+  "sha256": "11cfba868c58cb7fd282f38ce2e3123434c2afadd1a5eb59d290dc2f1a24bf2c",
+  "size": 80914280,
+  "notes": "Marka 0.4.14 - slower splash, new icon, dashboard polish. 3-second branded launch sequence with staged animations, a new Marka app icon (favicon/rail/splash/Windows exe), and a more distinctive dashboard hero. No grading or data changes.",
+  "signature": "mtUOAfEQgXDdv/L2dehIZvxNezwjA2gKiGtP99\u002BeqH7kR1DY/sWNoBAuym38w\u002BlgU0syAlvjWxaRqZuPWbvchw=="
 }
