@@ -1,8 +1,8 @@
 {
-  "version": "0.4.16",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.16/MarkaSetup-0.4.16.exe",
-  "sha256": "65e8703cf7a842e4794645e6c1f6f2e26ee3249b286a730844ba0c2f59643129",
-  "size": 80908304,
-  "notes": "Marka 0.4.16 - in-app update modal with live download progress, then Marka closes and installs the update automatically. Also includes the report-card learner picker and checklist fixes.",
-  "signature": "5X26/2vTIvdN5HQDe8DO7l73kyxrJ\u002BvwEP3cXg7U3B/UtaUQAMaSTuZNtstUfO\u002ByIKxCTrOKXaaGshat6FF9fQ=="
+  "version": "0.4.17",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.17/MarkaSetup-0.4.17.exe",
+  "sha256": "12ceca88429a2b603a55acac17c9b623a4f91b75ccf7bc50bd55e12b96e69264",
+  "size": 80921160,
+  "notes": "Marka 0.4.17 - checkout fix. Purchasing a plan now opens correctly, and the trial button never stays stuck.",
+  "signature": "ExXyVZkx9MPATB/0ogYEQcUlPAagN9GL9eyrsoPQmbA4rw42rL4Cn5kNL1newgP75BxucyIGwZIUnc\u002BwZ2lTmw=="
 }
