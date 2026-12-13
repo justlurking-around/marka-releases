@@ -1,7 +1,7 @@
 {
-  "version": "0.4.19",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.19/MarkaSetup-0.4.19.exe",
-  "sha256": "ae04e1c8637762f05dac27450531445664efa97e317994412d21e4c01998c919",
-  "notes": "Marka 0.4.19 - Settings shows only what a school needs: GitHub issue links, website hostname, update-manifest URL, ruleset fingerprint and clock diagnostic are gone, along with decorative status dots across the app. Signed installer, same DepEd ruleset.",
-  "signature": "jY4mdLFxAKmYV9SsAnIBSfGUmpA3xJYGAKfVRjCIRhfUioZQaO1SFTNNoRjPm/uWaBOWOkpGeDXz3Oz2LvSrCg=="
+  "version": "0.4.20",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.20/MarkaSetup-0.4.20.exe",
+  "sha256": "9c26914e723cba6de1a34d2e01d3c4054b59c1e6193768bfb36e8fb3aee0a157",
+  "notes": "Marka 0.4.20 - the simple loading screen is back, and the product descriptor is now School Records instead of Assessment OS. Same ruleset, signed installer.",
+  "signature": "aNmIidr4kXbxEVXCWtYja4Zrmz2\u002B39k5En\u002ByaO3SdsqLPlbDG2OMiOI42DcyV1\u002BUlbUa3Ucy3I/NAc1\u002B7uCviQ=="
 }
