@@ -1,7 +1,7 @@
 {
-  "version": "0.4.20",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.20/MarkaSetup-0.4.20.exe",
-  "sha256": "9c26914e723cba6de1a34d2e01d3c4054b59c1e6193768bfb36e8fb3aee0a157",
-  "notes": "Marka 0.4.20 - the simple loading screen is back, and the product descriptor is now School Records instead of Assessment OS. Same ruleset, signed installer.",
-  "signature": "aNmIidr4kXbxEVXCWtYja4Zrmz2\u002B39k5En\u002ByaO3SdsqLPlbDG2OMiOI42DcyV1\u002BUlbUa3Ucy3I/NAc1\u002B7uCviQ=="
+  "version": "0.4.21",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.21/MarkaSetup-0.4.21.exe",
+  "sha256": "7fdc80d3c5d096004b761cdf28e2cf7193aae26367522d0de3add0f2714ef154",
+  "notes": "Marka 0.4.21 - loading screen restyled to the light app theme (warm paper background) and the icon now animates through load and a ready finish. Simple layout kept. Same ruleset, signed installer.",
+  "signature": "\u002B\u002BlwgyQcSn1W2qxNhduknySqORde/T8cN2rvzMYeKBqejAaY82tojrnOLxS/Ig1gLcySnzcI3g8pfie/92R5hQ=="
 }
