@@ -1,8 +1,7 @@
 {
-  "version": "0.4.18",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.18/MarkaSetup-0.4.18.exe",
-  "sha256": "03b2c2c6893881cf058bb28257e96e8bfa47d96440381b4c044d7cabb5b718cd",
-  "size": 80918128,
-  "notes": "Marka 0.4.18 - end-to-end audit release. Fixes user confirmation, activation busy state, remark timeout, demo defaults, and real ruleset details. Clean package with no symbols, tests, or demo files.",
-  "signature": "TGTHCKlHomWW1HbMONZk8ai1m07lR/OONroWVeNUbQEE\u002BuTSkYQoVxGkzrU\u002ByPkwwO2Jmnbrp4Lsr77O4NOFuQ=="
+  "version": "0.4.19",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.19/MarkaSetup-0.4.19.exe",
+  "sha256": "ae04e1c8637762f05dac27450531445664efa97e317994412d21e4c01998c919",
+  "notes": "Marka 0.4.19 - Settings shows only what a school needs: GitHub issue links, website hostname, update-manifest URL, ruleset fingerprint and clock diagnostic are gone, along with decorative status dots across the app. Signed installer, same DepEd ruleset.",
+  "signature": "jY4mdLFxAKmYV9SsAnIBSfGUmpA3xJYGAKfVRjCIRhfUioZQaO1SFTNNoRjPm/uWaBOWOkpGeDXz3Oz2LvSrCg=="
 }
