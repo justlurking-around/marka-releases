@@ -1,8 +1,8 @@
 {
-  "version": "0.4.17",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.17/MarkaSetup-0.4.17.exe",
-  "sha256": "12ceca88429a2b603a55acac17c9b623a4f91b75ccf7bc50bd55e12b96e69264",
-  "size": 80921160,
-  "notes": "Marka 0.4.17 - checkout fix. Purchasing a plan now opens correctly, and the trial button never stays stuck.",
-  "signature": "ExXyVZkx9MPATB/0ogYEQcUlPAagN9GL9eyrsoPQmbA4rw42rL4Cn5kNL1newgP75BxucyIGwZIUnc\u002BwZ2lTmw=="
+  "version": "0.4.18",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.18/MarkaSetup-0.4.18.exe",
+  "sha256": "03b2c2c6893881cf058bb28257e96e8bfa47d96440381b4c044d7cabb5b718cd",
+  "size": 80918128,
+  "notes": "Marka 0.4.18 - end-to-end audit release. Fixes user confirmation, activation busy state, remark timeout, demo defaults, and real ruleset details. Clean package with no symbols, tests, or demo files.",
+  "signature": "TGTHCKlHomWW1HbMONZk8ai1m07lR/OONroWVeNUbQEE\u002BuTSkYQoVxGkzrU\u002ByPkwwO2Jmnbrp4Lsr77O4NOFuQ=="
 }
