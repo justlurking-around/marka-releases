@@ -1,7 +1,7 @@
 {
-  "version": "0.4.22",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.22/MarkaSetup-0.4.22.exe",
-  "sha256": "88d1a92842a6b9186e50cfadce5abec481681a357f42d76c96fe69a92ebdc71d",
-  "notes": "Marka 0.4.22 - Excel automation: import .xlsx or CSV workbooks with a review step before anything is saved, ECR-layout and one-sheet-per-subject support, a blank grade-entry template, exam analysis workbook, and a section summary workbook. Same ruleset, signed installer.",
-  "signature": "hhvruLSbViLksjrz5JgW9bVlZqtd25s0CYlnxVjfBy08MEMeVfWx0ezGYENmGfUqi8XfvtPsKTg/G0\u002BQBT8eRg=="
+  "version": "0.4.23",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.23/MarkaSetup-0.4.23.exe",
+  "sha256": "69e2784262db9c763bfa1e40fe5b81d196915ca87ef6990e6c47642506762f8d",
+  "notes": "Marka 0.4.23 - full print and OMR audit. The answer sheet is redesigned on a true A4 PDF with a labelled student ID grid, balanced question columns, the exam name/section/subject/term, and a teacher score box. SF2, CGS, and certificates now print; SF1/SF4/SF6/SF8/class-record columns no longer clip; dates print mm/dd/yyyy; the report-card header and mock chart are fixed. Reprint answer sheets printed before this build. Signed installer, same DO 015 ruleset.",
+  "signature": "25lmhI22pJ7ZahzABbCYut5dbPiq9MWPLhp2adYn0bntKfYEx7/\u002Bg/iJnJKoyX16ob0Sm7E6iuai3bAp6hUQTg=="
 }
