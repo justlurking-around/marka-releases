@@ -1,7 +1,7 @@
 {
-  "version": "0.4.21",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.21/MarkaSetup-0.4.21.exe",
-  "sha256": "7fdc80d3c5d096004b761cdf28e2cf7193aae26367522d0de3add0f2714ef154",
-  "notes": "Marka 0.4.21 - loading screen restyled to the light app theme (warm paper background) and the icon now animates through load and a ready finish. Simple layout kept. Same ruleset, signed installer.",
-  "signature": "\u002B\u002BlwgyQcSn1W2qxNhduknySqORde/T8cN2rvzMYeKBqejAaY82tojrnOLxS/Ig1gLcySnzcI3g8pfie/92R5hQ=="
+  "version": "0.4.22",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.22/MarkaSetup-0.4.22.exe",
+  "sha256": "88d1a92842a6b9186e50cfadce5abec481681a357f42d76c96fe69a92ebdc71d",
+  "notes": "Marka 0.4.22 - Excel automation: import .xlsx or CSV workbooks with a review step before anything is saved, ECR-layout and one-sheet-per-subject support, a blank grade-entry template, exam analysis workbook, and a section summary workbook. Same ruleset, signed installer.",
+  "signature": "hhvruLSbViLksjrz5JgW9bVlZqtd25s0CYlnxVjfBy08MEMeVfWx0ezGYENmGfUqi8XfvtPsKTg/G0\u002BQBT8eRg=="
 }
