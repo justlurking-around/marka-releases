@@ -1,7 +1,7 @@
 {
-  "version": "0.4.24",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.24/MarkaSetup-0.4.24.exe",
-  "sha256": "e5672f8f6661adaa6962c31bbd6860cbd446d6e0726e452e74df4de4524ce2eb",
-  "notes": "Marka 0.4.24 - first-run cleanup and gated sample data. First-run setup now reads as a clean school setup (no replace warning or cancel dead-end) and requires the administrator name. The St. Mark demo is clearly labeled Preview with sample data, carries a sample-data banner, and Start a real school replaces it after a backup. Blank schools show a real empty dashboard with no fake numbers, grade art, or all-clear copy. Sample sheet and print fixes from 0.4.23 unchanged; reprint answer sheets from before 0.4.23.",
-  "signature": "yVUBqk1yfxwVZ0U5fyaSiEgWWD4yQjpRXkTJwsX/sh76q5iuIA6GbNVAd03VMgbT\u002Bn\u002BgUeuw7zxvgWTH\u002B8o2Xw=="
+  "version": "0.4.25",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.25/MarkaSetup-0.4.25.exe",
+  "sha256": "2ce4dc08d89a31683ac99e94b2f53fbe3e56d87ac99e6bf10db6d05ae84289e6",
+  "notes": "Marka 0.4.25 - full demo coverage and view-only sample preview. Sample data now includes Kindergarten, Grade 1, Grade 8, and Grade 11 SHS sections (27 learners) with checklists, PACE, SHS units, scores, honors and certificate previews. Demo preview unlocks every feature but is view-only: only the left navigation, preview pickers, and Start a real school are active; settings, purchases, edits, imports, exports, and printing are locked. The sample banner is shorter and clearer. Also fixes dashboard context switching, cross-grade subject areas, and K/G1 class-record roster/print guidance. Signed installer, DO 015 ruleset unchanged.",
+  "signature": "uinihBLCd6EzkjG5HPbxKekexmAUJqdJUrZeyLMljeIfdT33BJliTK2rWD6G0mRz\u002B\u002B6g5p3rAf/cFUs7/VY5tQ=="
 }
