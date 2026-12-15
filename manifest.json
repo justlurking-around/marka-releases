@@ -1,7 +1,7 @@
 {
-  "version": "0.4.23",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.23/MarkaSetup-0.4.23.exe",
-  "sha256": "69e2784262db9c763bfa1e40fe5b81d196915ca87ef6990e6c47642506762f8d",
-  "notes": "Marka 0.4.23 - full print and OMR audit. The answer sheet is redesigned on a true A4 PDF with a labelled student ID grid, balanced question columns, the exam name/section/subject/term, and a teacher score box. SF2, CGS, and certificates now print; SF1/SF4/SF6/SF8/class-record columns no longer clip; dates print mm/dd/yyyy; the report-card header and mock chart are fixed. Reprint answer sheets printed before this build. Signed installer, same DO 015 ruleset.",
-  "signature": "25lmhI22pJ7ZahzABbCYut5dbPiq9MWPLhp2adYn0bntKfYEx7/\u002Bg/iJnJKoyX16ob0Sm7E6iuai3bAp6hUQTg=="
+  "version": "0.4.24",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.24/MarkaSetup-0.4.24.exe",
+  "sha256": "e5672f8f6661adaa6962c31bbd6860cbd446d6e0726e452e74df4de4524ce2eb",
+  "notes": "Marka 0.4.24 - first-run cleanup and gated sample data. First-run setup now reads as a clean school setup (no replace warning or cancel dead-end) and requires the administrator name. The St. Mark demo is clearly labeled Preview with sample data, carries a sample-data banner, and Start a real school replaces it after a backup. Blank schools show a real empty dashboard with no fake numbers, grade art, or all-clear copy. Sample sheet and print fixes from 0.4.23 unchanged; reprint answer sheets from before 0.4.23.",
+  "signature": "yVUBqk1yfxwVZ0U5fyaSiEgWWD4yQjpRXkTJwsX/sh76q5iuIA6GbNVAd03VMgbT\u002Bn\u002BgUeuw7zxvgWTH\u002B8o2Xw=="
 }
