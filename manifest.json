@@ -1,7 +1,7 @@
 {
-  "version": "0.4.25",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.25/MarkaSetup-0.4.25.exe",
-  "sha256": "2ce4dc08d89a31683ac99e94b2f53fbe3e56d87ac99e6bf10db6d05ae84289e6",
-  "notes": "Marka 0.4.25 - full demo coverage and view-only sample preview. Sample data now includes Kindergarten, Grade 1, Grade 8, and Grade 11 SHS sections (27 learners) with checklists, PACE, SHS units, scores, honors and certificate previews. Demo preview unlocks every feature but is view-only: only the left navigation, preview pickers, and Start a real school are active; settings, purchases, edits, imports, exports, and printing are locked. The sample banner is shorter and clearer. Also fixes dashboard context switching, cross-grade subject areas, and K/G1 class-record roster/print guidance. Signed installer, DO 015 ruleset unchanged.",
-  "signature": "uinihBLCd6EzkjG5HPbxKekexmAUJqdJUrZeyLMljeIfdT33BJliTK2rWD6G0mRz\u002B\u002B6g5p3rAf/cFUs7/VY5tQ=="
+  "version": "0.4.26",
+  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.26/MarkaSetup-0.4.26.exe",
+  "sha256": "b503e39ebf3bcb217ca740de700b455eba2f281506843e631b45e40f05c971d8",
+  "notes": "Marka 0.4.26 - official SY 2026-2027 school calendar and attendance alignment. Uses DO 009 s. 2026: 201 class days (Terms 69 / 65 / 67, Jun 8, 2026 to Apr 8, 2027) with declared holidays and monthly class days; SF2 and SF4 count official class days, SF9 monthly attendance cells now fill, and weekends/non-class days are shaded on SF2. Class record leaves missing scores blank and shows a dash instead of a premature 60, opens on the first section for mixed-grade schools, and LIS export explains that Kindergarten and Grade 1 use descriptors. Demo seeds daily attendance on official class days. Schema v11 backfills term dates on existing SY 2026-2027 databases. Signed installer, DO 015 ruleset unchanged.",
+  "signature": "IPBYogIQXpZGojtcTM9faUIeQjIjEaSESzI4IDfBY/RaUik8BJestik3h/m7gVkIrdg70RB2YmUBG/55CFkc9w=="
 }
