@@ -1,7 +1,7 @@
 {
-  "version": "0.4.26",
-  "url": "https://github.com/justlurking-around/marka-releases/releases/download/v0.4.26/MarkaSetup-0.4.26.exe",
-  "sha256": "b503e39ebf3bcb217ca740de700b455eba2f281506843e631b45e40f05c971d8",
-  "notes": "Marka 0.4.26 - official SY 2026-2027 school calendar and attendance alignment. Uses DO 009 s. 2026: 201 class days (Terms 69 / 65 / 67, Jun 8, 2026 to Apr 8, 2027) with declared holidays and monthly class days; SF2 and SF4 count official class days, SF9 monthly attendance cells now fill, and weekends/non-class days are shaded on SF2. Class record leaves missing scores blank and shows a dash instead of a premature 60, opens on the first section for mixed-grade schools, and LIS export explains that Kindergarten and Grade 1 use descriptors. Demo seeds daily attendance on official class days. Schema v11 backfills term dates on existing SY 2026-2027 databases. Signed installer, DO 015 ruleset unchanged.",
-  "signature": "IPBYogIQXpZGojtcTM9faUIeQjIjEaSESzI4IDfBY/RaUik8BJestik3h/m7gVkIrdg70RB2YmUBG/55CFkc9w=="
+  "version": "0.4.27",
+  "url": "https://marka-downloads.vercel.app/MarkaSetup-0.4.27.exe",
+  "sha256": "7f96ef9aabfd82c1bbaf7dafa2aa9df117cc3a9498f742cd1510f52a54191a57",
+  "notes": "Marka 0.4.27 - security hardening: obfuscated multi-file release with signed EXE/DLLs, signed installer and uninstaller, verifiable bundle integrity, host-side role checks for privileged settings/users/license/backup actions, stronger phone-scanner token, Paddle webhook ordering and fail-closed rate limiting. Live Paddle credentials and Worker/website deployment still required for production checkout.",
+  "signature": "z3M9x9uz8q/CCHyjbp7uZNjnRn\u002B9L\u002B10ctb4sFD2MqWtFkNRxP\u002BvlP6nNiYbQtOCyvDeuKBEtw/0dID7TQ0FTg=="
 }
